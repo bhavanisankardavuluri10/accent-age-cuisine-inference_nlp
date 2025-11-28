@@ -40,17 +40,26 @@ npm install
 cd ..
 ```
 
-## 2. Download Model Artifacts
+## 2. Download Model & Dataset Artifacts
 
-- **Google Drive folder** (accent + age weights):<br>
+- **Model weights** (accent + age):<br>
   <https://drive.google.com/drive/folders/1abSQ2qsh9jUMDh8ZLAbT2TksLCQVOXwl?usp=sharing>
+- **IndicAccentDB subset** (six-state speech dataset):<br>
+  <https://drive.google.com/drive/folders/108bMRsOJgZNLcXi4XFnJBizYzlJQd9N0?usp=sharing>
 
-Place the downloaded files in `models/`:
+Place the downloaded files in `models/` and `extras/training/data/IndicAccentDB` respectively:
 
 ```
 models/
 ├── accent_bilstm_hubert.pth   (~1 GB)
 └── age_classifier.joblib      (<10 MB)
+```
+
+```
+extras/training/data/IndicAccentDB/
+├── andhra_pradesh/
+├── tamil/
+└── … (one subfolder per accent)
 ```
 
 ## 3. Run the Application
