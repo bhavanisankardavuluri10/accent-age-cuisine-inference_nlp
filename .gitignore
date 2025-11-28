@@ -1,0 +1,21 @@
+# Python environments
+.venv/
+__pycache__/
+*.pyc
+
+# Node artifacts
+react_app/node_modules/
+react_app/dist/
+
+# Model artifacts
+models/*.pth
+models/*.pt
+models/*.joblib
+models/*.bin
+
+# Local datasets
+extras/training/data/
+
+# OS files
+.DS_Store
+Thumbs.db

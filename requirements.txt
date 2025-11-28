@@ -1,0 +1,16 @@
+# PyTorch with CUDA 12.4 support - install with:
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu124
+# Or for CPU-only:
+# pip install torch torchvision torchaudio
+torch>=2.6.0
+torchvision>=0.21.0
+torchaudio>=2.6.0
+transformers
+accelerate
+librosa
+numpy
+scikit-learn
+tqdm
+joblib
+flask
+flask-cors
